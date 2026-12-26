@@ -13,16 +13,16 @@ RETRY_DELAY = 2.0
 
 p = argparse.ArgumentParser()
 p.add_argument("--match", default="MX Master 3S", help="substring of the input device name")
-p.add_argument("--threshold", type=int, default=120,
+p.add_argument("--threshold", type=int, default=250,
                help="thumb wheel: hi-res units per desktop switch (120 = one detent)")
 p.add_argument("--cooldown", type=float, default=0.25,
                help="thumb wheel: seconds to ignore input after a switch")
 p.add_argument("--idle", type=float, default=0.4,
                help="reset accumulated movement after this many idle seconds")
-p.add_argument("--invert", action="store_true", help="thumb wheel: swap left/right")
-p.add_argument("--scroll-arrows", action="store_true",
+p.add_argument("--invert", action="store_true", default = 'True', help="thumb wheel: swap left/right")
+p.add_argument("--scroll-arrows", action="store_true", default ='True',
                help="turn the scroll wheel into Up/Down arrow key presses (requires --grab)")
-p.add_argument("--scroll-threshold", type=int, default=120,
+p.add_argument("--scroll-threshold", type=int, default=24,
                help="scroll wheel: hi-res units per arrow press (120 = one detent)")
 p.add_argument("--scroll-invert", action="store_true", help="scroll wheel: swap Up/Down")
 p.add_argument("--grab", action="store_true",

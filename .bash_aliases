@@ -34,7 +34,7 @@ a gc='git commit'
 a gs='git status'
 a gu='git restore --staged' # unstage
 a gpsh='git push'
-a gl="git log --graph --oneline --decorate --exclude='refs/copilot/checkpoints/**' --all"
+a gl="git log --graph --oneline --decorate --exclude='refs/copilot/checkpoints/**' --all --format='%h %cd %an: %s' --date=format-local:'%Y-%m-%d %H:%M:%S'"
 
 a gpul='git pull'
 a grph='git rev-parse --short HEAD'
